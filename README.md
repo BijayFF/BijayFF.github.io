@@ -10,7 +10,7 @@ Mobile-first modded APK catalog homepage based on the approved visual mockup.
 ## Add an APK
 Open `script.js` and add an object to the `apps` array:
 
-{
+`{
   name: "My App",
   version: "v1.0",
   category: "Tools",
@@ -18,7 +18,7 @@ Open `script.js` and add an object to the `apps` array:
   iconClass: "my-app",
   description: "Short description.",
   badge: "New"
-}
+}`
 
 ## Add real download links
 Replace the `downloadApp()` function with your own link mapping or backend/Firebase logic.
